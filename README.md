@@ -4,7 +4,8 @@ Annotation files, scripts and summary results for the nuclear and mitochondrial 
 (Hymenoptera: Apidae: Meliponini), one of the most widespread and commonly reared stingless bees in the Neotropics.
 
 **Download:** all annotation files are attached to the
-[latest release](https://github.com/thiagomaframg/tetragonisca_angustula_genome/releases/latest).
+[latest release](https://github.com/thiagomaframg/tetragonisca_angustula_genome/releases/latest), and listed on the
+[web page](https://thiagomaframg.github.io/tetragonisca_angustula_genome/).
 
 ## Publication
 
@@ -99,8 +100,91 @@ tRNAscan-SE, with 182 tRNAs. Those results are kept here as separate files and a
 | — KEGG orthologue | 6,360 | 61.8 |
 | — GO term | 6,003 | 58.3 |
 
-**InterProScan 6.0.0** (with SignalP 6.0 and Phobius) is still running. Its results, and a per-gene summary table, will
-be added in a later release.
+**InterProScan 6.0.0** (InterPro 111.0: CDD, Gene3D, MobiDB-lite, NCBIfam, PANTHER, Pfam, PIRSF, PIRSR, PRINTS, SFLD,
+SMART, SUPERFAMILY, with SignalP 6.0 and Phobius), on the same proteins:
+
+| Annotation | Genes | % |
+|---|---:|---:|
+| Any InterProScan match | 10,116 | 98.3 |
+| InterPro entry | 9,255 | 89.9 |
+| Pfam domain | 8,921 | 86.7 |
+| GO term | 8,283 | 80.5 |
+| Signal peptide (SignalP) | 1,337 | 13.0 |
+| Transmembrane helix (Phobius) | 2,761 | 26.8 |
+
+10,194 genes (99.1%) have a result from eggNOG-mapper, InterProScan or both. One row per gene, combining the two, is in
+`Tang_EGAPx.functional_by_gene.tsv.gz`.
+
+<!-- functional-charts -->
+#### Charts by database
+
+Click a database to open its chart.
+
+<details>
+<summary><b>InterPro</b>: 9,255 genes (89.9%)</summary>
+
+![Most frequent InterPro entries](figures/functional/interpro.png)
+
+Top 20 of 12,015 entries.
+
+</details>
+
+<details>
+<summary><b>Pfam (InterProScan)</b>: 8,921 genes (86.7%)</summary>
+
+![Most frequent Pfam domains](figures/functional/pfam.png)
+
+Top 20 of 6,445 domains.
+
+</details>
+
+<details>
+<summary><b>GO (InterProScan)</b>: 8,283 genes (80.5%)</summary>
+
+![Most frequent GO terms](figures/functional/go.png)
+
+Top 7 per ontology (BP: biological process; MF: molecular function; CC: cellular component). Root and obsolete terms are left out.
+
+</details>
+
+<details>
+<summary><b>KEGG KO</b>: 6,360 genes (61.8%)</summary>
+
+![Most frequent KEGG pathways](figures/functional/kegg.png)
+
+Top 20 pathways, global and overview maps excluded. Disease maps appear because KEGG pathways are shared across organisms.
+
+</details>
+
+<details>
+<summary><b>eggNOG</b>: 9,902 genes (96.2%)</summary>
+
+![COG categories (eggNOG)](figures/functional/eggnog_cog.png)
+
+9,109 genes have a COG category; a gene may have more than one.
+
+</details>
+
+<details>
+<summary><b>SignalP</b>: 1,337 genes (13.0%)</summary>
+
+![Signal peptide length (SignalP 6.0)](figures/functional/signalp.png)
+
+869 of the 1,337 proteins have no transmembrane helix (Phobius).
+
+</details>
+
+<details>
+<summary><b>Transmembrane helix (Phobius)</b>: 2,761 genes (26.8%)</summary>
+
+![Number of transmembrane helices (Phobius)](figures/functional/phobius.png)
+
+Genes with at least one predicted helix.
+
+</details>
+
+**[Open the interactive version](https://thiagomaframg.github.io/tetragonisca_angustula_genome/functional_annotation.html)**: click a database in panel (a) and its chart appears in panel (b).
+<!-- /functional-charts -->
 
 ## Mitogenome
 
@@ -127,7 +211,9 @@ Nuclear sequence names are GenBank accessions (`JAWNGG020000001.1` onwards).
 | `Tang_EGAPx.gff3.gz` / `.gtf.gz` | gene models |
 | `Tang_EGAPx.proteins.faa.gz`, `.cds.fna.gz`, `.transcripts.fna.gz` | sequences of all isoforms |
 | `Tang_EGAPx.proteins_longest.faa.gz` | longest protein of each protein-coding gene |
+| `Tang_EGAPx.functional_by_gene.tsv.gz` | one row per protein-coding gene: eggNOG-mapper and InterProScan |
 | `Tang_EGAPx.eggnog.annotations.tsv.gz` | eggNOG-mapper results |
+| `Tang_EGAPx.interproscan.tsv.gz` / `.gff3.gz` | InterProScan results |
 | `Tang_mitogenome_OR030859.2.gb` / `.fasta` / `.gff3` | mitogenome, as in GenBank |
 | `Tang_ncRNA.infernal.tblout.gz` | Infernal hits against Rfam |
 | `Tang_tRNA.tRNAscan.gff3.gz` / `.out.gz` | tRNAscan-SE results |
@@ -139,7 +225,9 @@ EGAPx identifiers (`egapxtmp_*`) are local, temporary identifiers, not NCBI acce
 
 ```
 scripts/     how the files were produced
-results/     repeat table, gene counts, ncRNA classes, BUSCO summary, mitogenome gene table
+results/     repeat table, gene counts, ncRNA classes, BUSCO summary, functional counts, mitogenome gene table
+figures/     functional annotation charts
+docs/        web page (GitHub Pages)
 ```
 
 The scripts are a record of the analyses run on one server, not a packaged pipeline; paths are hard-coded. SignalP and

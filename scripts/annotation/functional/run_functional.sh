@@ -22,13 +22,13 @@ fi
 cat > nextflow.config <<EOT
 process {
     executor = 'local'
-    cpus = 8
-    memory = '40.GB'
+    cpus = 1
+    memory = '6.GB'
     beforeScript = '''
         export PATH=/usr/local/bin:/usr/bin:/bin:/home/thiagomafra/bin/ips_python_shim:\$PATH
     '''
 }
-executor { queueSize = 4; cpus = 16; memory = '80.GB' }
+executor { queueSize = 24; cpus = 24; memory = '144.GB' }
 apptainer {
     enabled = true
     autoMounts = true
@@ -49,7 +49,7 @@ params {
         }
         phobius {
             name = "Phobius"
-            dir = "/opt/apps/interproscan-5.63-95.0/bin/phobius/1.01"
+            dir = "/opt/apps/interproscan-5.70-102.0/bin/phobius/1.01"
             has_data = false
         }
     }
@@ -60,5 +60,5 @@ nice -n 10 nextflow run ebi-pf-team/interproscan6 -r 6.0.0 -profile apptainer \
   --input jatai_proteins_longest.faa --outdir interproscan6 \
   --datadir /home/thiagomafra/projetos/interproscan6_test/data --formats TSV,GFF3 \
   --applications CDD,Gene3D,MobiDB-lite,NCBIfam,PANTHER,Pfam,PIRSF,PIRSR,PRINTS,SFLD,SMART,SUPERFAMILY,signalp_euk,phobius \
-  --goterms --pathways --no-matches-api
+  --interpro 111.0 --goterms --pathways --no-matches-api
 echo DONE
