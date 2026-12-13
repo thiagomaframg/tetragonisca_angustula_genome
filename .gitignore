@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+release/
+*.fa
+*.fasta
+*.fna
+*.faa
+*.fastq
+*.gz
+*.bam

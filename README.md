@@ -1,0 +1,155 @@
+# *Tetragonisca angustula* genome
+
+Annotation files, scripts and summary results for the nuclear and mitochondrial genomes of the jataí, *Tetragonisca angustula*
+(Hymenoptera: Apidae: Meliponini), one of the most widespread and commonly reared stingless bees in the Neotropics.
+
+**Download:** all annotation files are attached to the
+[latest release](https://github.com/thiagomaframg/tetragonisca_angustula_genome/releases/latest).
+
+## Publication
+
+> Ferrari RR, Ricardo PC, Dias FC, de Souza Araujo N, Soares DO, Zhou QS, Zhu CD, Coutinho LL, Arias MC, Batista TM
+> (2024) The nuclear and mitochondrial genome assemblies of *Tetragonisca angustula* (Apidae: Meliponini), a tiny yet
+> remarkable pollinator in the Neotropics. *BMC Genomics* 25: 587.
+> [doi:10.1186/s12864-024-10502-z](https://doi.org/10.1186/s12864-024-10502-z)
+
+| NCBI record | Accession |
+|---|---|
+| Assembly (`jatai_v2`) | [GCA_036937485.2](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_036937485.2/) |
+| BioProject | [PRJNA970376](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA970376) |
+| BioSample | [SAMN35000760](https://www.ncbi.nlm.nih.gov/biosample/SAMN35000760) |
+| WGS | JAWNGG000000000.2 |
+
+**Two gene sets exist for this assembly.** This repository distributes a **reannotation made in 2026 with NCBI
+EGAPx**, which is not part of the article. The annotation described in the article (BRAKER3) is the one deposited with
+the assembly in GenBank.
+
+## Assembly
+
+| Metric | Value |
+|---|---|
+| Total length | 284,491,823 bp |
+| Scaffolds / contigs | 683 / 791 |
+| Scaffold N50 / L50 | 1.02 Mb / 91 |
+| Contig N50 | 975 kb |
+| GC | 37.5% |
+| BUSCO, genome (hymenoptera_odb10), as published | C 97.1% |
+| Data | 2.31 Gb PacBio HiFi and 45.70 Gb Illumina |
+| Assembler | MaSuRCA 4.1.0, NextPolish, SAMBA, SSPACE |
+| Sample | males, Porto Seguro, Bahia, Brazil (isolate ASF017062); HiFi from two females, São Paulo |
+
+## Repeats and masking
+
+**22.09%** of the assembly (62.84 Mb) is masked, in 445,793 elements. This is the masking reported in the article.
+
+| Category | Elements | Mb | % of assembly |
+|---|---:|---:|---:|
+| Retroelements | 12,616 | 7.92 | 2.78 |
+| — LINEs | 8,467 | 5.92 | 2.08 |
+| — LTR elements | 4,119 | 2.00 | 0.70 |
+| DNA transposons | 48,412 | 12.18 | 4.28 |
+| Rolling circles | 921 | 3.08 | 1.08 |
+| Unclassified | 152,888 | 28.94 | 10.17 |
+| Simple repeats | 196,861 | 8.97 | 3.15 |
+| Low complexity | 33,402 | 1.75 | 0.61 |
+
+Method: RepeatModeler 2.0.3 to build a species library, then RepeatMasker 4.1.4 (rmblast 2.11.0). The article cites
+versions 2.0.2 and 4.1.2; the versions here are the ones recorded in the run logs. The full table is in
+[results/repeats/RepeatMasker.tbl](results/repeats/RepeatMasker.tbl).
+
+EGAPx applies its own masking (WindowMasker, 31.5%) during gene prediction. The masked genomes distributed here come
+from RepeatMasker, not from EGAPx.
+
+## Gene annotation (EGAPx)
+
+NCBI EGAPx (taxid 166442) on GCA_036937485.2, with paired-end RNA-seq from larvae, nurses and foragers (nine
+libraries), protein alignments with miniprot, Gnomon, tRNAscan-SE and cmsearch. Configuration:
+[scripts/annotation/egapx](scripts/annotation/egapx).
+
+| Feature | EGAPx (this repository) | BRAKER3 (article, GenBank) |
+|---|---:|---:|
+| Protein-coding genes | 10,290 | 11,668 |
+| mRNAs | 23,748 | 17,458 |
+| Non-coding genes | 1,294 | see below |
+| Non-transcribed pseudogenes | 107 | |
+| Other genes | 17 | |
+| Total genes | 11,708 | |
+
+The article reports 17,459 protein-coding genes. That figure corresponds to **transcripts**: the GenBank record has
+11,668 genes and 17,458 mRNAs.
+
+BUSCO 5.8.2 on the EGAPx proteins (longest isoform per gene, hymenoptera_odb12, n = 5,920):
+**C 99.1% [S 98.9, D 0.2], F 0.2, M 0.7**.
+
+## Other non-coding RNAs
+
+The article also reports an independent search with Infernal 1.1.5 (Rfam 14.9), with 4,108 ncRNA elements, and
+tRNAscan-SE, with 182 tRNAs. Those results are kept here as separate files and are not merged into the EGAPx GFF3.
+
+## Functional annotation
+
+**eggNOG-mapper 2.1.12** (eggNOG 5.0.2, DIAMOND, eukaryote scope), counted on the longest protein of each of the
+10,290 protein-coding genes:
+
+| Annotation | Genes | % |
+|---|---:|---:|
+| Orthologous group | 9,902 | 96.2 |
+| — COG category | 9,109 | 88.5 |
+| — Pfam domain | 8,891 | 86.4 |
+| — KEGG orthologue | 6,360 | 61.8 |
+| — GO term | 6,003 | 58.3 |
+
+**InterProScan 6.0.0** (with SignalP 6.0 and Phobius) is still running. Its results, and a per-gene summary table, will
+be added in a later release.
+
+## Mitogenome
+
+The mitogenome is the one published with the article: GenBank
+[OR030859.2](https://www.ncbi.nlm.nih.gov/nuccore/OR030859.2), a circular molecule of **17,410 bp** with 13
+protein-coding genes, 22 tRNAs and 2 rRNAs, all on the same strand. Gene table:
+[results/mitogenome/genes.tsv](results/mitogenome/genes.tsv).
+
+In the GenBank record, the `rrnL` and `rrnS` notes of the two rRNA features appear to be swapped relative to their
+product names (12S is the small subunit, 16S the large one).
+
+
+## Release files
+
+Nuclear sequence names are GenBank accessions (`JAWNGG020000001.1` onwards).
+
+| File | Content |
+|---|---|
+| `Tang_genome.softmasked.fna.gz` | assembly with repeats in lower case |
+| `Tang_genome.hardmasked.fna.gz` | assembly with repeats replaced by N |
+| `Tang_repeats.RepeatMasker.out.gz` / `.gff.gz` | RepeatMasker output |
+| `Tang_repeats.bed.gz` | repeat intervals: name, score, strand, class/family |
+| `Tang_repeat_library.RepeatModeler.fa.gz` | species repeat library (not manually curated) |
+| `Tang_EGAPx.gff3.gz` / `.gtf.gz` | gene models |
+| `Tang_EGAPx.proteins.faa.gz`, `.cds.fna.gz`, `.transcripts.fna.gz` | sequences of all isoforms |
+| `Tang_EGAPx.proteins_longest.faa.gz` | longest protein of each protein-coding gene |
+| `Tang_EGAPx.eggnog.annotations.tsv.gz` | eggNOG-mapper results |
+| `Tang_mitogenome_OR030859.2.gb` / `.fasta` / `.gff3` | mitogenome, as in GenBank |
+| `Tang_ncRNA.infernal.tblout.gz` | Infernal hits against Rfam |
+| `Tang_tRNA.tRNAscan.gff3.gz` / `.out.gz` | tRNAscan-SE results |
+
+EGAPx identifiers (`egapxtmp_*`) are local, temporary identifiers, not NCBI accessions. They differ from the
+`QLX08_*` locus tags of the GenBank annotation.
+
+## Repository layout
+
+```
+scripts/     how the files were produced
+results/     repeat table, gene counts, ncRNA classes, BUSCO summary, mitogenome gene table
+```
+
+The scripts are a record of the analyses run on one server, not a packaged pipeline; paths are hard-coded. SignalP and
+Phobius require their own licences.
+
+## License
+
+The scripts in `scripts/` are released under the [MIT License](LICENSE). When using the data, please cite the article
+above and state that the gene set is the EGAPx reannotation from this repository.
+
+## Contact
+
+Thiago Mafra Batista ([@thiagomaframg](https://github.com/thiagomaframg))

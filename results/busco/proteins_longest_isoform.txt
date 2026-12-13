@@ -1,0 +1,19 @@
+# BUSCO version is: 5.8.2 
+# The lineage dataset is: hymenoptera_odb12 (Creation date: 2025-07-01, number of genomes: 78, number of BUSCOs: 5920)
+# Summarized benchmarking in BUSCO notation for file jatai_proteins_longest.faa
+# BUSCO was run in mode: proteins
+
+	***** Results: *****
+
+	C:99.1%[S:98.9%,D:0.2%],F:0.2%,M:0.7%,n:5920	   
+	5865	Complete BUSCOs (C)			   
+	5853	Complete and single-copy BUSCOs (S)	   
+	12	Complete and duplicated BUSCOs (D)	   
+	13	Fragmented BUSCOs (F)			   
+	42	Missing BUSCOs (M)			   
+	5920	Total BUSCO groups searched		   
+
+Dependencies and versions:
+	hmmsearch: 3.3
+	python: sys.version_info(major=3, minor=10, micro=12, releaselevel='final', serial=0)
+	busco: 5.8.2

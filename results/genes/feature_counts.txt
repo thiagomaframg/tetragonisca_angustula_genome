@@ -1,0 +1,53 @@
+
+Overall Counts:
+  genes: 11708
+    genes (other): 17
+    genes (non-transcribed pseudo): 107
+    genes (transcribed pseudo): 0
+    genes (has variants): 5591
+    genes (partial): 141
+    genes (Ig TCR segment): 0
+    genes (non coding): 1294
+    genes (protein coding): 10290
+    genes (major correction): 91
+    genes (minor correction): 0
+    genes (premature stop): 21
+    genes (has frameshifts): 81
+  mRNAs: 23748
+    mRNAs (exon <= 3nt): 2
+    mRNAs (partial): 141
+    mRNAs (correction): 91
+    mRNAs (model): 23748
+    mRNAs (fully supported): 23284
+    mRNAs (ab initio > 5%): 178
+    mRNAs (has gaps): 0
+    mRNAs (model with correction): 91
+  non-coding RNAs: 2619
+    non-coding RNAs (exon <= 3nt): 0
+    non-coding RNAs (partial): 0
+    non-coding RNAs (correction): 0
+    non-coding RNAs (model): 2619
+    non-coding RNAs (fully supported): 2347
+    non-coding RNAs (ab initio > 5%): 0
+    non-coding RNAs (has gaps): 0
+  pseudo transcripts: 123
+    pseudo transcripts (exon <= 3nt): 0
+    pseudo transcripts (partial): 0
+    pseudo transcripts (correction): 0
+    pseudo transcripts (model): 123
+    pseudo transcripts (fully supported): 47
+    pseudo transcripts (ab initio > 5%): 0
+    pseudo transcripts (has gaps): 0
+  CDSs: 23748
+    CDSs (exon <= 3nt): 434
+    CDSs (partial): 141
+    CDSs (correction): 91
+    CDSs (model): 23748
+    CDSs (fully supported): 23284
+    CDSs (ab initio > 5%): 228
+    CDSs (model with correction): 91
+    CDSs (major correction): 91
+    CDSs (minor correction): 0
+    CDSs (premature stop): 21
+    CDSs (has frameshifts): 81
+

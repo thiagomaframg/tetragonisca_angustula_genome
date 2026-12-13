@@ -1,0 +1,10 @@
+genome: /home/thiagomafra/projetos/asf/jatai/ncbi_dataset/data/GCA_036937485.2/GCA_036937485.2_jatai_v2_genomic.fna
+taxid: 166442
+short_reads: /home/thiagomafra/projetos/asf/jatai/anotacao/egapx/jatai_egapx_rnaseq_short_reads.txt
+busco_lineage: hymenoptera_odb12
+trnascan:
+  enabled: true
+cmsearch:
+  enabled: true
+protein_aligner_name: miniprot
+proteins_best_n_orgs: 10
