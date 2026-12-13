@@ -1,7 +1,7 @@
 # *Tetragonisca angustula* genome
 
 Annotation files, scripts and summary results for the nuclear and mitochondrial genomes of the jataí, *Tetragonisca angustula*
-(Hymenoptera: Apidae: Meliponini), one of the most widespread and commonly reared stingless bees in the Neotropics.
+(Hymenoptera: Apidae: Meliponini).
 
 ## Photos
 
@@ -11,14 +11,17 @@ Annotation files, scripts and summary results for the nuclear and mitochondrial 
 <td align="center" width="33%"><img src="photos/02_worker_in_flight.jpg" alt="Worker in flight" width="260"><br>Worker in flight</td>
 <td align="center" width="33%"><img src="photos/03_worker_on_entrance_tube.jpg" alt="Worker on the entrance tube" width="260"><br>Worker on the entrance tube</td>
 </tr>
-<tr>
-<td align="center" width="33%"><img src="photos/04_workers_at_entrance.jpg" alt="Workers at the nest entrance" width="260"><br>Workers at the nest entrance</td>
-<td align="center" width="33%"><img src="photos/05_entrance_tube.jpg" alt="Workers in and around the entrance tube" width="260"><br>Workers in and around the entrance tube</td>
-<td align="center" width="33%"><img src="photos/06_worker_side_view.jpg" alt="Worker on the side of the entrance tube" width="260"><br>Worker on the side of the entrance tube</td>
-</tr>
 </table>
 
-Photos used with the photographer’s permission; the photographer’s name will be added. They are not covered by the licenses of this repository.
+## The jataí
+
+Stingless bees (Apidae: Meliponini) comprise more than 600 described species in the tropics and southern subtropics, and are important pollinators of native plants and crops. Brazil alone hosts over 40% of them (about 250 species).
+
+*Tetragonisca angustula* (Latreille) is known in Brazil as *jataí*, a Tupi-Guarani name meaning “little bee”. It occurs across much of Latin America, from Rio Grande do Sul, in southern Brazil, to Chiapas, in Mexico, in environments that range from large forest fragments to major cities. It can nest in almost any small cavity and forages on a broad range of plants, which probably helps explain its success.
+
+It is the most commonly reared stingless bee in Brazil: it is easy to manage, the workers are docile and its honey has a comparatively high market value, so many households earn income from its honey and colonies. In 2024 we published the first genome assembly of the species, a resource for studies of social behaviour and evolution, population genetics and conservation.
+
+*Text based on the introduction of Ferrari et al. (2024), where the references are given.*
 
 ## Data
 
@@ -282,3 +285,15 @@ above and state that the gene set is the EGAPx reannotation from this repository
 ## Contact
 
 Thiago Mafra Batista ([@thiagomaframg](https://github.com/thiagomaframg))
+
+## More photos
+
+<table>
+<tr>
+<td align="center" width="33%"><img src="photos/04_workers_at_entrance.jpg" alt="Workers at the nest entrance" width="260"><br>Workers at the nest entrance</td>
+<td align="center" width="33%"><img src="photos/05_entrance_tube.jpg" alt="Workers in and around the entrance tube" width="260"><br>Workers in and around the entrance tube</td>
+<td align="center" width="33%"><img src="photos/06_worker_side_view.jpg" alt="Worker on the side of the entrance tube" width="260"><br>Worker on the side of the entrance tube</td>
+</tr>
+</table>
+
+Photos used with the photographer’s permission; the photographer’s name will be added. They are not covered by the licenses of this repository.
