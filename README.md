@@ -197,6 +197,26 @@ In the GenBank record, the `rrnL` and `rrnS` notes of the two rRNA features appe
 product names (12S is the small subunit, 16S the large one).
 
 
+![Map of the Tetragonisca angustula mitogenome](figures/article_fig1_mitogenome_map.png)
+
+*Figure 1 of Ferrari et al. (2024): circular map of the mitogenome, with gene directions, Illumina and PacBio HiFi
+coverage and GC skew. Photo of the bee inside the figure: Cristiano Menezes.*
+
+![Mitogenome organization in corbiculate bees](figures/article_fig2_mitogenome_organization.png)
+
+*Figure 2 of Ferrari et al. (2024): mitogenome organization of T. angustula compared with other corbiculate bees.
+Colours mark blocks of protein-coding genes that keep the same organization after rearrangements.*
+
+## Phylogeny and gene families
+
+![Dated phylogeny and gene family evolution](figures/article_fig3_phylogeny_gene_families.png)
+
+*Figure 3 of Ferrari et al. (2024): dated maximum-likelihood tree of Hymenoptera from single-copy orthologues, with gene
+family expansions, contractions and rapid evolution. This analysis belongs to the article and does not use the EGAPx
+reannotation.*
+
+Figures 1–3 are reproduced without changes from the article, which is open access under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
 ## Release files
 
 Nuclear sequence names are GenBank accessions (`JAWNGG020000001.1` onwards).
@@ -226,7 +246,7 @@ EGAPx identifiers (`egapxtmp_*`) are local, temporary identifiers, not NCBI acce
 ```
 scripts/     how the files were produced
 results/     repeat table, gene counts, ncRNA classes, BUSCO summary, functional counts, mitogenome gene table
-figures/     functional annotation charts
+figures/     article figures and functional annotation charts
 docs/        web page (GitHub Pages)
 ```
 
@@ -235,7 +255,8 @@ Phobius require their own licences.
 
 ## License
 
-The scripts in `scripts/` are released under the [MIT License](LICENSE). When using the data, please cite the article
+The scripts in `scripts/` are released under the [MIT License](LICENSE). The article figures in `figures/` are
+from Ferrari et al. (2024), under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). When using the data, please cite the article
 above and state that the gene set is the EGAPx reannotation from this repository.
 
 ## Contact
