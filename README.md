@@ -3,6 +3,25 @@
 Annotation files, scripts and summary results for the nuclear and mitochondrial genomes of the jataí, *Tetragonisca angustula*
 (Hymenoptera: Apidae: Meliponini), one of the most widespread and commonly reared stingless bees in the Neotropics.
 
+## Photos
+
+<table>
+<tr>
+<td align="center" width="33%"><img src="photos/01_worker_at_entrance.jpg" alt="Worker on the rim of the entrance tube" width="260"><br>Worker on the rim of the entrance tube</td>
+<td align="center" width="33%"><img src="photos/02_worker_in_flight.jpg" alt="Worker in flight" width="260"><br>Worker in flight</td>
+<td align="center" width="33%"><img src="photos/03_worker_on_entrance_tube.jpg" alt="Worker on the entrance tube" width="260"><br>Worker on the entrance tube</td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="photos/04_workers_at_entrance.jpg" alt="Workers at the nest entrance" width="260"><br>Workers at the nest entrance</td>
+<td align="center" width="33%"><img src="photos/05_entrance_tube.jpg" alt="Workers in and around the entrance tube" width="260"><br>Workers in and around the entrance tube</td>
+<td align="center" width="33%"><img src="photos/06_worker_side_view.jpg" alt="Worker on the side of the entrance tube" width="260"><br>Worker on the side of the entrance tube</td>
+</tr>
+</table>
+
+Photos used with the photographer’s permission; the photographer’s name will be added. They are not covered by the licenses of this repository.
+
+## Data
+
 **Download:** all annotation files are attached to the
 [latest release](https://github.com/thiagomaframg/tetragonisca_angustula_genome/releases/latest), and listed on the
 [web page](https://thiagomaframg.github.io/tetragonisca_angustula_genome/).
@@ -248,6 +267,7 @@ scripts/     how the files were produced
 results/     repeat table, gene counts, ncRNA classes, BUSCO summary, functional counts, mitogenome gene table
 figures/     article figures and functional annotation charts
 docs/        web page (GitHub Pages)
+photos/      photos of the species
 ```
 
 The scripts are a record of the analyses run on one server, not a packaged pipeline; paths are hard-coded. SignalP and
@@ -255,7 +275,7 @@ Phobius require their own licences.
 
 ## License
 
-The scripts in `scripts/` are released under the [MIT License](LICENSE). The article figures in `figures/` are
+The scripts in `scripts/` are released under the [MIT License](LICENSE). The photos in `photos/` are not covered by it; ask before reusing them. The article figures in `figures/` are
 from Ferrari et al. (2024), under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). When using the data, please cite the article
 above and state that the gene set is the EGAPx reannotation from this repository.
 
