@@ -23,6 +23,16 @@ It is the most commonly reared stingless bee in Brazil: it is easy to manage, th
 
 *Text based on the introduction of Ferrari et al. (2024), where the references are given.*
 
+### Em português
+
+As abelhas sem ferrão (Apidae: Meliponini) reúnem mais de 600 espécies descritas nas regiões tropicais e no sul das subtropicais, e são importantes polinizadoras de plantas nativas e cultivadas. Só o Brasil abriga mais de 40% delas (cerca de 250 espécies).
+
+*Tetragonisca angustula* (Latreille) é conhecida no Brasil como *jataí*, nome tupi-guarani que significa “abelhinha”. Ocorre em boa parte da América Latina, do Rio Grande do Sul até Chiapas, no México, em ambientes que vão de grandes fragmentos florestais a grandes centros urbanos. Pode nidificar em quase qualquer cavidade pequena e coleta recursos em uma ampla variedade de plantas, o que provavelmente ajuda a explicar seu sucesso.
+
+É a abelha sem ferrão mais criada no Brasil: o manejo é fácil, as operárias são dóceis e o mel tem valor de mercado relativamente alto, por isso muitas famílias obtêm renda com o mel e as colônias. Em 2024 publicamos a primeira montagem do genoma da espécie, um recurso para estudos de comportamento social e evolução, genética de populações e conservação.
+
+*Texto baseado na introdução de Ferrari et al. (2024), onde estão as referências.*
+
 ## Data
 
 **Download:** all annotation files are attached to the
